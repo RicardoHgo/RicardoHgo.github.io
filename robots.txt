@@ -1,0 +1,21 @@
+# Robots.txt para TITAN IPS (https://titanips.mx)
+# Optimizado para indexación en Google, Bing, Yahoo, DuckDuckGo y Yandex
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /privacidad.html
+Allow: /terminos.html
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.webp
+Allow: /*.svg
+Allow: /*.ico
+Allow: /*.css
+Allow: /*.js
+Allow: /sitemap.xml
+Allow: /site.webmanifest
+Disallow: /scripts/
+
+# Sitemap oficial
+Sitemap: https://titanips.mx/sitemap.xml

@@ -1,9 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://titanips.mx/</loc>
-        <lastmod>2026-10-16</lastmod>
+        <xhtml:link rel="alternate" hreflang="es" href="https://titanips.mx/"/>
+        <xhtml:link rel="alternate" hreflang="es-MX" href="https://titanips.mx/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://titanips.mx/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://titanips.mx/"/>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://titanips.mx/?lang=en</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://titanips.mx/"/>
+        <xhtml:link rel="alternate" hreflang="es-MX" href="https://titanips.mx/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://titanips.mx/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://titanips.mx/"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://titanips.mx/privacidad.html</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://titanips.mx/privacidad.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://titanips.mx/privacidad.html?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://titanips.mx/privacidad.html"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
+    <url>
+        <loc>https://titanips.mx/terminos.html</loc>
+        <xhtml:link rel="alternate" hreflang="es" href="https://titanips.mx/terminos.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://titanips.mx/terminos.html?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://titanips.mx/terminos.html"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
     </url>
 </urlset>

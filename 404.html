@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Página no encontrada | TITAN IPS</title>
+    <meta name="description" content="La ruta solicitada no existe o fue reubicada. Regresa al portal oficial de TITAN IPS para explorar nuestras soluciones de ciberseguridad, redes críticas e IA.">
+    <meta name="robots" content="noindex, follow">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <script>
+        if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1' && location.protocol !== 'file:') {
+            location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+        }
+    </script>
+
+    <!-- Favicon Suite & PWA Web Manifest -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=20261210">
+    <link rel="shortcut icon" href="/favicon.ico?v=20261210">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261210">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=20261210">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261210">
+    <link rel="manifest" href="/site.webmanifest?v=20261210">
+    <meta name="theme-color" content="#00235a">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #00235a;
+            --accent-blue: #0055cc;
+            --dark-grey: #363636;
+            --muted-slate: #475569;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #eef5ff 0%, #ffffff 55%, #f3f7fc 100%);
+            color: var(--dark-grey);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        header {
+            padding: 16px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.92);
+            border-bottom: 1px solid rgba(0, 35, 90, 0.08);
+        }
+        .logo-link img {
+            height: 54px;
+            width: auto;
+            display: block;
+        }
+        .lang-switcher {
+            display: inline-flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1.5px solid rgba(0, 85, 204, 0.25);
+            border-radius: 22px;
+            padding: 3px 6px;
+            gap: 4px;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 700;
+            color: #4b5563;
+            padding: 4px 10px;
+            border-radius: 14px;
+        }
+        .lang-btn.active {
+            background: linear-gradient(135deg, #0055cc 0%, #002855 100%);
+            color: #ffffff;
+        }
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        .card-404 {
+            max-width: 680px;
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid rgba(0, 35, 90, 0.12);
+            border-radius: 24px;
+            padding: 48px 36px;
+            text-align: center;
+            box-shadow: 0 24px 60px rgba(0, 35, 90, 0.08);
+        }
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0, 85, 204, 0.1);
+            color: #004494;
+            border: 1px solid rgba(0, 85, 204, 0.25);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            margin-bottom: 18px;
+        }
+        .code-404 {
+            font-size: clamp(4.2rem, 12vw, 6.8rem);
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(135deg, #00235a 0%, #0055cc 65%, #0088cc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+            letter-spacing: -0.04em;
+        }
+        h1 {
+            font-size: 1.75rem;
+            color: var(--primary-blue);
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+        p {
+            font-size: 1.02rem;
+            line-height: 1.65;
+            color: var(--muted-slate);
+            margin-bottom: 28px;
+        }
+        .btn-metallic {
+            background: linear-gradient(145deg, #0055cc 0%, #00235a 100%);
+            color: #ffffff;
+            padding: 15px 34px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            display: inline-block;
+            box-shadow: 0 10px 25px rgba(0, 35, 90, 0.3);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .btn-metallic:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 32px rgba(0, 35, 90, 0.45);
+        }
+        .quick-links {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(0, 35, 90, 0.08);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+        .quick-links a {
+            color: #004494;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.92rem;
+        }
+        .quick-links a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--dark-grey);
+            color: #ffffff;
+            font-size: 0.88rem;
+        }
+        footer a {
+            color: #93c5fd;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/" class="logo-link" aria-label="TITAN IPS Inicio">
+            <img src="/logo%20tips2_3.png" alt="TITAN IPS - Global Tech & Architecture Control" width="158" height="54" decoding="async">
+        </a>
+        <div class="lang-switcher" role="group" aria-label="Selector de idioma">
+            <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="card-404">
+            <span class="status-pill" id="txt-pill">Error HTTP 404 • Ruta Protegida</span>
+            <div class="code-404">404</div>
+            <h1 id="txt-title">Ruta no encontrada o reubicada</h1>
+            <p id="txt-desc">La dirección que intentaste consultar no existe en el portal de TITAN IPS o ha sido movida bajo nuestra arquitectura de control. Utiliza el botón principal para volver al portal corporativo.</p>
+            <a href="/" class="btn-metallic" id="txt-cta">Volver al Portal TITAN IPS</a>
+
+            <div class="quick-links">
+                <a href="/#soluciones" id="lnk-sol">Portafolio de Soluciones</a>
+                <a href="/#noticias" id="lnk-news">Tendencias &amp; Mercado</a>
+                <a href="/#contacto" id="lnk-contact">Contacto Corporativo</a>
+                <a href="/privacidad.html" id="lnk-priv">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <span>TITAN IPS &copy; 2026. Global Tech &amp; Architecture Control.</span>
+        <span>|</span>
+        <a href="/privacidad.html" id="ftr-priv">Aviso de Privacidad</a>
+        <a href="/terminos.html" id="ftr-terms">Términos y Condiciones</a>
+    </footer>
+
+    <script>
+        (function() {
+            const copy = {
+                es: {
+                    titleTag: '404 - Página no encontrada | TITAN IPS',
+                    pill: 'Error HTTP 404 • Ruta Protegida',
+                    h1: 'Ruta no encontrada o reubicada',
+                    desc: 'La dirección que intentaste consultar no existe en el portal de TITAN IPS o ha sido movida bajo nuestra arquitectura de control. Utiliza el botón principal para volver al portal corporativo.',
+                    cta: 'Volver al Portal TITAN IPS',
+                    sol: 'Portafolio de Soluciones',
+                    news: 'Tendencias & Mercado',
+                    contact: 'Contacto Corporativo',
+                    priv: 'Aviso de Privacidad',
+                    terms: 'Términos y Condiciones'
+                },
+                en: {
+                    titleTag: '404 - Page Not Found | TITAN IPS',
+                    pill: 'HTTP 404 Error • Protected Route',
+                    h1: 'Route not found or relocated',
+                    desc: 'The URL you requested does not exist on the TITAN IPS portal or has moved under our architecture control. Use the primary button below to return to the corporate home page.',
+                    cta: 'Return to TITAN IPS Home',
+                    sol: 'Solutions Portfolio',
+                    news: 'Market & Trends',
+                    contact: 'Corporate Contact',
+                    priv: 'Privacy Policy',
+                    terms: 'Terms & Conditions'
+                }
+            };
+            function applyLang(lang) {
+                const l = lang === 'en' ? 'en' : 'es';
+                const c = copy[l];
+                document.documentElement.lang = l;
+                document.title = c.titleTag;
+                document.getElementById('txt-pill').textContent = c.pill;
+                document.getElementById('txt-title').textContent = c.h1;
+                document.getElementById('txt-desc').textContent = c.desc;
+                document.getElementById('txt-cta').textContent = c.cta;
+                document.getElementById('lnk-sol').textContent = c.sol;
+                document.getElementById('lnk-news').textContent = c.news;
+                document.getElementById('lnk-contact').textContent = c.contact;
+                document.getElementById('lnk-priv').textContent = c.priv;
+                document.getElementById('ftr-priv').textContent = c.priv;
+                document.getElementById('ftr-terms').textContent = c.terms;
+                document.querySelectorAll('[data-lang]').forEach(b => {
+                    const active = b.getAttribute('data-lang') === l;
+                    b.classList.toggle('active', active);
+                    b.setAttribute('aria-pressed', active ? 'true' : 'false');
+                });
+                try { localStorage.setItem('titan_ips_lang', l); } catch (e) {}
+            }
+            document.querySelectorAll('[data-lang]').forEach(b => {
+                b.addEventListener('click', () => applyLang(b.getAttribute('data-lang')));
+            });
+            try {
+                const q = new URLSearchParams(window.location.search).get('lang');
+                const st = localStorage.getItem('titan_ips_lang');
+                applyLang(q === 'en' ? 'en' : (st === 'en' ? 'en' : 'es'));
+            } catch (e) {}
+        })();
+    </script>
+</body>
+</html>
