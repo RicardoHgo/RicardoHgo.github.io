@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Términos y Condiciones de Uso | TITAN IPS</title>
-    <meta name="description" content="Consulta los Términos y Condiciones de uso del sitio web corporativo titanips.mx, propiedad intelectual, alianzas tecnológicas y alcance de servicios de TITAN IPS.">
+    <title>Términos y Condiciones | TITAN IPS Monterrey — Ciberseguridad</title>
+    <meta name="description" content="Términos y Condiciones de TITAN IPS en Monterrey, Nuevo León, México. Servicios B2B de integradores de ciberseguridad, IA empresarial y auditoría GRC.">
     <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="MX-NLE">
+    <meta name="geo.placename" content="Monterrey">
     <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <script>
@@ -28,13 +30,50 @@
     <meta name="theme-color" content="#00235a">
 
     <meta property="og:site_name" content="TITAN IPS">
-    <meta property="og:title" content="Términos y Condiciones | TITAN IPS">
-    <meta property="og:description" content="Términos legales, propiedad intelectual y alcance de consultoría B2B en TITAN IPS.">
+    <meta property="og:title" content="Términos y Condiciones | TITAN IPS Monterrey — Ciberseguridad, IA y GRC">
+    <meta property="og:description" content="Términos legales, propiedad intelectual y alcance de consultoría en ciberseguridad, IA empresarial y auditoría TI / GRC en Monterrey, Nuevo León, México.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://titanips.mx/terminos.html">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:image" content="https://titanips.mx/og-preview.jpg">
+    <meta property="og:image:secure_url" content="https://titanips.mx/og-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="TITAN IPS - Términos y Condiciones de Uso Corporativo">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Términos y Condiciones | TITAN IPS Monterrey — Ciberseguridad, IA y GRC">
+    <meta name="twitter:description" content="Marco legal y alcance de servicios B2B de TITAN IPS en Monterrey, Nuevo León, México.">
+    <meta name="twitter:image" content="https://titanips.mx/og-preview.jpg">
+    <meta name="twitter:image:alt" content="TITAN IPS - Global Tech & Architecture Control">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Términos y Condiciones de Uso | TITAN IPS",
+      "url": "https://titanips.mx/terminos.html",
+      "inLanguage": "es-MX",
+      "isPartOf": {
+        "@id": "https://titanips.mx/#website"
+      },
+      "about": {
+        "@type": "ProfessionalService",
+        "name": "TITAN IPS",
+        "url": "https://titanips.mx/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Monterrey",
+          "addressRegion": "Nuevo León",
+          "addressCountry": "MX"
+        },
+        "areaServed": ["Monterrey", "Nuevo León", "México"],
+        "knowsAbout": ["Integradores de ciberseguridad", "Inteligencia Artificial Empresarial", "Auditoría TI / GRC"]
+      }
+    }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -165,7 +204,7 @@
 <body>
     <header>
         <a href="/" class="logo-link" aria-label="TITAN IPS Inicio">
-            <img src="logo%20tips2_3.png" alt="TITAN IPS - Global Tech & Architecture Control" width="153" height="52" decoding="async">
+            <img src="logo%20tips2_3.png" alt="TITAN IPS — Integradores de Ciberseguridad, IA Empresarial y Auditoría GRC en Monterrey" width="153" height="52" fetchpriority="high" decoding="async">
         </a>
         <div class="header-right">
             <a href="/" class="back-link" id="lbl-back">&larr; Volver al sitio</a>
@@ -304,8 +343,8 @@
 
             function setLegalLang(lang) {
                 const l = lang === 'en' ? 'en' : 'es';
-                document.documentElement.lang = l;
-                document.title = l === 'en' ? 'Terms & Conditions | TITAN IPS' : 'Términos y Condiciones de Uso | TITAN IPS';
+                document.documentElement.lang = (l === 'en') ? 'en' : 'es-MX';
+                document.title = l === 'en' ? 'Terms & Conditions | TITAN IPS Monterrey' : 'Términos y Condiciones | TITAN IPS Monterrey — Ciberseguridad';
                 document.getElementById('lbl-back').innerHTML = l === 'en' ? '&larr; Back to home' : '&larr; Volver al sitio';
                 document.getElementById('ftr-priv').textContent = l === 'en' ? 'Privacy Policy' : 'Aviso de Privacidad';
                 document.getElementById('terms-content').innerHTML = htmlContent[l];

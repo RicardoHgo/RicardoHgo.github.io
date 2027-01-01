@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aviso de Privacidad y Protección de Datos | TITAN IPS</title>
-    <meta name="description" content="Conoce el Aviso de Privacidad Integral de TITAN IPS bajo la LFPDPPP de México y estándares internacionales: tratamiento de datos, cookies y derechos ARCO.">
+    <title>Aviso de Privacidad | TITAN IPS Monterrey — Ciberseguridad y GRC</title>
+    <meta name="description" content="Aviso de Privacidad Integral de TITAN IPS en Monterrey, Nuevo León, México. Datos B2B para integradores de ciberseguridad, IA y auditoría TI / GRC.">
     <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="MX-NLE">
+    <meta name="geo.placename" content="Monterrey">
     <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <script>
@@ -28,13 +30,50 @@
     <meta name="theme-color" content="#00235a">
 
     <meta property="og:site_name" content="TITAN IPS">
-    <meta property="og:title" content="Aviso de Privacidad | TITAN IPS">
-    <meta property="og:description" content="Política de Privacidad, Derechos ARCO y uso transparente de cookies analíticas en TITAN IPS.">
+    <meta property="og:title" content="Aviso de Privacidad | TITAN IPS Monterrey — Ciberseguridad, IA y GRC">
+    <meta property="og:description" content="Política de Privacidad, Derechos ARCO y protección de datos para servicios de ciberseguridad, IA empresarial y auditoría TI / GRC en Monterrey, Nuevo León, México.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://titanips.mx/privacidad.html">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:image" content="https://titanips.mx/og-preview.jpg">
+    <meta property="og:image:secure_url" content="https://titanips.mx/og-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="TITAN IPS - Aviso de Privacidad y Protección de Datos Corporativos">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aviso de Privacidad | TITAN IPS Monterrey — Ciberseguridad, IA y GRC">
+    <meta name="twitter:description" content="Política de Privacidad, Derechos ARCO y protección de datos de TITAN IPS en Monterrey, Nuevo León, México.">
+    <meta name="twitter:image" content="https://titanips.mx/og-preview.jpg">
+    <meta name="twitter:image:alt" content="TITAN IPS - Global Tech & Architecture Control">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Aviso de Privacidad Integral | TITAN IPS",
+      "url": "https://titanips.mx/privacidad.html",
+      "inLanguage": "es-MX",
+      "isPartOf": {
+        "@id": "https://titanips.mx/#website"
+      },
+      "about": {
+        "@type": "ProfessionalService",
+        "name": "TITAN IPS",
+        "url": "https://titanips.mx/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Monterrey",
+          "addressRegion": "Nuevo León",
+          "addressCountry": "MX"
+        },
+        "areaServed": ["Monterrey", "Nuevo León", "México"],
+        "knowsAbout": ["Integradores de ciberseguridad", "Inteligencia Artificial Empresarial", "Auditoría TI / GRC"]
+      }
+    }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -181,7 +220,7 @@
 <body>
     <header>
         <a href="/" class="logo-link" aria-label="TITAN IPS Inicio">
-            <img src="logo%20tips2_3.png" alt="TITAN IPS - Global Tech & Architecture Control" width="153" height="52" decoding="async">
+            <img src="logo%20tips2_3.png" alt="TITAN IPS — Integradores de Ciberseguridad, IA Empresarial y Auditoría GRC en Monterrey" width="153" height="52" fetchpriority="high" decoding="async">
         </a>
         <div class="header-right">
             <a href="/" class="back-link" id="lbl-back">&larr; Volver al sitio</a>
@@ -335,8 +374,8 @@
 
             function setLegalLang(lang) {
                 const l = lang === 'en' ? 'en' : 'es';
-                document.documentElement.lang = l;
-                document.title = l === 'en' ? 'Privacy Policy & Data Protection | TITAN IPS' : 'Aviso de Privacidad y Protección de Datos | TITAN IPS';
+                document.documentElement.lang = (l === 'en') ? 'en' : 'es-MX';
+                document.title = l === 'en' ? 'Privacy Policy & Data Protection | TITAN IPS Monterrey' : 'Aviso de Privacidad | TITAN IPS Monterrey — Ciberseguridad y GRC';
                 document.getElementById('lbl-back').innerHTML = l === 'en' ? '&larr; Back to home' : '&larr; Volver al sitio';
                 document.getElementById('ftr-terms').textContent = l === 'en' ? 'Terms & Conditions' : 'Términos y Condiciones';
                 document.getElementById('legal-content').innerHTML = htmlContent[l];
